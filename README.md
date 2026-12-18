@@ -1,17 +1,17 @@
-# hiro_app
+# Hiro
 
-A new Flutter project.
+Hiro est une application mobile permettant le bloccage de sites web et d'application. 
+L'application fonctionne avec une extension du même nom et qui s'intègre directement dans Firefox.
+Pour le moment l'application ne possède que trois types de bloccage différents, et que le bloccage de site web.
+Dans le futur le bloccage des applications ainsi que la surveiollance du temps passé sur un site web ou sur des applications seront disponible.
 
-## Getting Started
+## Extension
 
-This project is a starting point for a Flutter application.
+L'extension est déjà fonctionnel et sera rajouté à ce repo en temps voulu. 
+Les informations récupérés par l'extension ne sont en aucun cas des informations sensibles (en tête url uniquement). 
+Le code sera en libre service excepté pour les identifiants de connexion à une base de données.
 
-A few resources to get you started if this is your first Flutter project:
+## Inforamtion complémentaire
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+L'application comme l'extension fonctionne grâce à une base de données PostgreSQL en ligne,
+ici nous utilisons Supabase. Nous invitons toutes personnes le souhaitant à reprendre l'application et à y ajouter les modifications qu'ils souhaitent. Cependant ce projet étant personnel aucune pull request ne sera accepté.
